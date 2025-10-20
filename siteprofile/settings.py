@@ -3,8 +3,9 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = "replace-me"
-DEBUG = True
-ALLOWED_HOSTS = ["*"]
+DEBUG = False
+ALLOWED_HOSTS = ['the1priority.ru', 'www.the1priority.ru']
+
 
 INSTALLED_APPS = [
     "django.contrib.admin",
